@@ -1,0 +1,26 @@
+# 依赖
+node_modules/
+
+# 运行时数据（数据库、密钥、残留锁）
+data/
+*.db
+*.db.lock
+*.lock
+
+# 日志
+*.log
+server.log
+server.err.log
+
+# 本地验证产物
+shots/
+_test-api.ps1
+_probe.js
+_e2e.js
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

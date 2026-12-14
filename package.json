@@ -1,0 +1,19 @@
+{
+  "name": "logistics-manager",
+  "version": "1.0.0",
+  "private": true,
+  "description": "轻量物流管理系统（订单 / 调度 / 仓储 / 客户 / 车辆 / 报表）",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "seed": "node server/seed.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.1",
+    "node-sqlite3-wasm": "^0.8.0"
+  }
+}
