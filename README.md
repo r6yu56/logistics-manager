@@ -1,5 +1,8 @@
 # 运通物流管理系统（Logistics Manager）
 
+[![CI](https://github.com/r6yu56/logistics-manager/actions/workflows/ci.yml/badge.svg)](https://github.com/r6yu56/logistics-manager/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](#license)
+
 一个开箱即用的轻量级物流管理后台，覆盖 **订单 → 调度 → 运输轨迹 → 签收 → 仓储 → 报表** 的完整业务闭环。
 
 前端为原生 HTML/CSS/JavaScript（无需构建工具），后端为 Node.js + Express，数据落在本地 SQLite 数据库（WebAssembly 版本，**不需要在 Windows 上安装 C++ 编译环境**）。
